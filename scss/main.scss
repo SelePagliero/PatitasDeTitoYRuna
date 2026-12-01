@@ -1,3 +1,26 @@
 // Punto de entrada: se compila a css/style.css
 @use 'utilities/variables';
 @use 'utilities/mixins';
+
+// Base
+@use 'base/base';
+@use 'base/tipografia';
+
+// Layout
+@use 'layout/header';
+@use 'layout/nav';
+@use 'layout/contenido';
+
+// Componentes
+@use 'components/buttons';
+@use 'components/cards';
+@use 'components/listas';
+@use 'components/figuras';
+@use 'components/form';
+@use 'components/carousel';
+@use 'components/modal';
+
+// Layout que va al final
+@use 'layout/footer';
+// Las grillas van después de .seccion porque reemplazan su display: flex por grid
+@use 'layout/grillas';

@@ -1,0 +1,15 @@
+@use '../utilities/variables' as *;
+@use '../utilities/mixins' as *;
+
+// ---------- Contenido principal ----------
+.contenido {
+    max-width: $ancho-contenido;
+    margin: 0 auto;
+    padding: $espacio-xl;
+}
+
+.seccion {
+    @include columna-flex($espacio-lg);
+    padding: $espacio-xl;
+    margin-bottom: $espacio-seccion;
+}

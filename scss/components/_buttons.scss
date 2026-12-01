@@ -1,0 +1,32 @@
+@use '../utilities/variables' as *;
+
+// ---------- Botones ----------
+.boton {
+    padding: $espacio-sm $espacio-xxl;
+    background-color: $color-terracota;
+    color: $color-blanco;
+    border: none;
+    border-radius: $radio-pildora;
+    font-family: $fuente-titulos;
+    font-size: $texto-base;
+    font-weight: $peso-medio;
+    cursor: pointer;
+    transition: background-color $transicion, color $transicion, transform $transicion-rapida;
+
+    &:hover,
+    &:focus {
+        background-color: $color-marron;
+        color: $color-amarillo;
+    }
+
+    &:focus {
+        outline: $borde-medio solid $color-terracota;
+        outline-offset: $separacion-foco;
+    }
+
+    &:active {
+        background-color: $color-amarillo;
+        color: $color-marron;
+        transform: scale(0.96);
+    }
+}

@@ -1,0 +1,29 @@
+@use '../utilities/variables' as *;
+
+// ---------- Reset ----------
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+// Anula los márgenes que Bootstrap les pone a estas etiquetas
+p,
+h1,
+h2,
+h3,
+ul,
+figure {
+    margin: 0;
+    padding: 0;
+}
+
+// ---------- Estilos globales ----------
+.pagina {
+    background-color: $color-crema;
+    color: $color-marron;
+    font-family: $fuente-texto;
+    font-size: $texto-base;
+    font-weight: $peso-normal;
+    line-height: $interlineado;
+}

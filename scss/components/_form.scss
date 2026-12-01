@@ -1,0 +1,22 @@
+@use '../utilities/variables' as *;
+@use '../utilities/mixins' as *;
+
+// ---------- Formulario ----------
+.formulario {
+    @include columna-flex($espacio-lg);
+}
+
+.etiqueta {
+    display: block;
+    font-weight: $peso-negrita;
+}
+
+.campo {
+    width: $ancho-completo;
+    max-width: $ancho-maximo-media;
+    padding: $espacio-sm;
+    border: $borde-fino solid $color-marron;
+    border-radius: $radio-chico;
+    font-family: $fuente-texto;
+    font-size: $texto-base;
+}

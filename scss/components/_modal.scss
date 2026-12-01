@@ -1,0 +1,37 @@
+@use '../utilities/variables' as *;
+@use '../utilities/mixins' as *;
+
+// ---------- Modal de Bootstrap ----------
+.modal-promo {
+    background-color: $color-crema;
+    color: $color-marron;
+    border: $borde-grueso solid $color-amarillo;
+    border-radius: $radio-grande;
+    font-family: $fuente-texto;
+
+    .modal-header,
+    .modal-footer {
+        border-color: $color-amarillo;
+    }
+
+    // Cruz de cerrar en terracota y anillo de foco con la paleta
+    .btn-close {
+        --bs-btn-close-bg: #{icono-cerrar($color-terracota)};
+        --bs-btn-close-opacity: 1;
+        --bs-btn-close-hover-opacity: 1;
+        --bs-btn-close-focus-opacity: 1;
+        --bs-btn-close-focus-shadow: #{$anillo-foco};
+    }
+}
+
+.titulo-modal {
+    color: $color-terracota;
+    font-family: $fuente-titulos;
+    font-size: $texto-modal;
+    font-weight: $peso-negrita;
+}
+
+// Fondo oscuro detrás del modal en marrón
+.modal-backdrop {
+    --bs-backdrop-bg: #{$color-marron};
+}

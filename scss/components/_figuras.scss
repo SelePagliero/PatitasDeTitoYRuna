@@ -1,0 +1,20 @@
+@use '../utilities/variables' as *;
+@use '../utilities/mixins' as *;
+
+// ---------- Imágenes con epígrafe ----------
+.figura {
+    @include columna-flex($espacio-sm);
+    align-items: center;
+    text-align: center;
+}
+
+.imagen {
+    width: $ancho-completo;
+    max-width: $ancho-maximo-media;
+    border-radius: $radio-grande;
+}
+
+.epigrafe {
+    font-size: $texto-chico;
+    font-style: italic;
+}

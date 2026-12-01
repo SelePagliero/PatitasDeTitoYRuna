@@ -1,0 +1,23 @@
+@use '../utilities/variables' as *;
+@use '../utilities/mixins' as *;
+
+// ---------- Tarjetas ----------
+.tarjeta {
+    @include columna-flex($espacio-sm);
+    padding: $espacio-xl;
+    background-color: $color-blanco;
+    border-left: $borde-tarjeta solid $color-amarillo;
+    border-radius: $radio-chico;
+    transition: transform $transicion, box-shadow $transicion;
+
+    &:hover,
+    &:focus-within {
+        transform: translateY(-4px);
+        box-shadow: $sombra-tarjeta;
+    }
+
+    &:active {
+        transform: translateY(-1px);
+        box-shadow: $sombra-tarjeta-activa;
+    }
+}

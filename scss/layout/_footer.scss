@@ -1,0 +1,28 @@
+@use '../utilities/variables' as *;
+
+// ---------- Pie de página ----------
+.pie {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: $espacio-xl;
+    padding: $espacio-xl;
+    background-color: $color-marron;
+    color: $color-crema;
+}
+
+// Redes sociales
+.redes {
+    &-lista {
+        display: flex;
+        align-items: center;
+        gap: $espacio-xxl;
+        list-style: none;
+    }
+
+    &-enlace {
+        color: $color-amarillo;
+        font-weight: $peso-negrita;
+    }
+}

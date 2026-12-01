@@ -1,0 +1,30 @@
+@use '../utilities/variables' as *;
+
+// ---------- Encabezado ----------
+.encabezado {
+    padding: $espacio-xl;
+    background-color: $color-marron;
+}
+
+// Logo y nombre de la marca
+.marca {
+    display: flex;
+    align-items: center;
+    gap: $espacio-md;
+    color: $color-crema;
+    font-family: $fuente-titulos;
+    font-size: $texto-h2;
+    font-weight: $peso-negrita;
+    white-space: normal;
+    flex: 1;
+
+    &:hover,
+    &:focus {
+        color: $color-amarillo;
+    }
+}
+
+.logo {
+    width: $ancho-logo;
+    border-radius: $radio-circulo;
+}

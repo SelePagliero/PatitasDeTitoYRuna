@@ -1,0 +1,141 @@
+@use '../utilities/variables' as *;
+@use '../utilities/mixins' as *;
+
+// ---------- Grillas de tarjetas ----------
+// Base mobile: todo apilado en 1 columna
+@mixin grilla-base {
+    display: grid;
+    grid-template-columns: $columnas-1;
+    gap: $espacio-lg;
+}
+
+.destacados {
+    @include grilla-base;
+    grid-template-areas:
+        "titulo"
+        "cachorros"
+        "camas"
+        "collares";
+}
+
+.categorias {
+    @include grilla-base;
+    grid-template-areas:
+        "titulo"
+        "alimentos"
+        "accesorios"
+        "juguetes"
+        "higiene";
+}
+
+.servicios-grilla {
+    @include grilla-base;
+    grid-template-areas:
+        "titulo"
+        "bano"
+        "envios"
+        "asesoramiento";
+}
+
+.destacados,
+.categorias,
+.servicios-grilla {
+    .titulo-seccion {
+        grid-area: titulo;
+    }
+}
+
+// Áreas de cada tarjeta
+.tarjeta {
+    &-cachorros {
+        grid-area: cachorros;
+    }
+
+    &-camas {
+        grid-area: camas;
+    }
+
+    &-collares {
+        grid-area: collares;
+    }
+
+    &-alimentos {
+        grid-area: alimentos;
+    }
+
+    &-accesorios {
+        grid-area: accesorios;
+    }
+
+    &-juguetes {
+        grid-area: juguetes;
+    }
+
+    &-higiene {
+        grid-area: higiene;
+    }
+
+    &-bano {
+        grid-area: bano;
+    }
+
+    &-envios {
+        grid-area: envios;
+    }
+
+    &-asesoramiento {
+        grid-area: asesoramiento;
+    }
+}
+
+// ---------- Tablet ----------
+@include tablet {
+    .destacados {
+        grid-template-columns: $columnas-2;
+        grid-template-areas:
+            "titulo titulo"
+            "cachorros camas"
+            "collares collares";
+    }
+
+    .categorias {
+        grid-template-columns: $columnas-2;
+        grid-template-areas:
+            "titulo titulo"
+            "alimentos accesorios"
+            "juguetes higiene";
+    }
+
+    .servicios-grilla {
+        grid-template-columns: $columnas-2;
+        grid-template-areas:
+            "titulo titulo"
+            "bano envios"
+            "asesoramiento asesoramiento";
+    }
+}
+
+// ---------- Escritorio ----------
+@include escritorio {
+    .destacados {
+        grid-template-columns: $columnas-3;
+        grid-template-areas:
+            "titulo titulo titulo"
+            "cachorros camas collares";
+    }
+
+    .categorias {
+        grid-template-columns: $columnas-2;
+        grid-template-areas:
+            "titulo titulo"
+            "alimentos accesorios"
+            "juguetes higiene";
+    }
+
+    .servicios-grilla {
+        grid-template-columns: $columnas-3;
+        grid-template-areas:
+            "titulo titulo titulo"
+            "bano envios asesoramiento";
+    }
+}

@@ -1,0 +1,61 @@
+@use '../utilities/variables' as *;
+@use '../utilities/mixins' as *;
+
+// ---------- Navbar de Bootstrap personalizada ----------
+// Botón hamburguesa
+.boton-menu {
+    border: $borde-fino solid $color-amarillo;
+    transition: background-color $transicion, box-shadow $transicion;
+
+    // Rayitas del botón en amarillo
+    .navbar-toggler-icon {
+        @include icono-hamburguesa($color-amarillo);
+    }
+
+    &:hover {
+        background-color: $color-terracota;
+    }
+
+    &:focus {
+        box-shadow: $anillo-foco;
+    }
+
+    &:active {
+        background-color: $color-amarillo;
+
+        // Rayitas en marrón para que no desaparezcan sobre el fondo amarillo
+        .navbar-toggler-icon {
+            @include icono-hamburguesa($color-marron);
+        }
+    }
+}
+
+// El menú usa solo el ancho que necesita
+.encabezado .navbar-collapse {
+    flex-grow: 0;
+}
+
+// Links del menú
+.menu-enlace {
+    padding: $espacio-xs $espacio-md;
+    color: $color-amarillo;
+    font-family: $fuente-texto;
+    font-weight: $peso-negrita;
+    border-radius: $radio-chico;
+    transition: color $transicion, background-color $transicion, box-shadow $transicion;
+
+    &:hover,
+    &:focus {
+        color: $color-marron;
+        background-color: $color-amarillo;
+    }
+
+    &:focus {
+        box-shadow: $anillo-foco;
+    }
+
+    &:active {
+        color: $color-crema;
+        background-color: $color-terracota;
+    }
+}

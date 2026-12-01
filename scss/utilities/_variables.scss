@@ -45,10 +45,12 @@ $borde-grueso: 4px;
 $borde-tarjeta: 5px;
 
 // ---------- Anchos ----------
+$ancho-completo: 100%;
 $ancho-logo: 80px;
 $ancho-contenido: 900px;
 $ancho-maximo-media: 400px;
 $tamano-icono-carrusel: 3rem;
+$tamano-flecha-carrusel: 50%;
 
 // ---------- Columnas de las grillas ----------
 $columnas-1: 1fr;
@@ -59,6 +61,7 @@ $columnas-3: 1fr 1fr 1fr;
 $transicion: 0.2s ease;
 $transicion-rapida: 0.1s ease;
 $anillo-foco: 0 0 0 $borde-medio $color-terracota;
+$separacion-foco: 2px;
 $sombra-tarjeta: 0 8px 16px rgba($color-marron, 0.15);
 $sombra-tarjeta-activa: 0 2px 6px rgba($color-marron, 0.2);
 $opacidad-control: 0.85;

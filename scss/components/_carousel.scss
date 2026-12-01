@@ -1,0 +1,44 @@
+@use '../utilities/variables' as *;
+
+// ---------- Galería (carousel de Bootstrap) ----------
+.carrusel {
+    border: $borde-grueso solid $color-amarillo;
+    border-radius: $radio-grande;
+    overflow: hidden;
+
+    &-imagen {
+        aspect-ratio: 16 / 9;
+        object-fit: contain;
+        background-color: $color-crema;
+    }
+
+    // Flechas
+    &-control {
+        opacity: $opacidad-control;
+        transition: opacity $transicion;
+
+        &:hover,
+        &:focus {
+            opacity: 1;
+
+            .carrusel-icono {
+                background-color: $color-marron;
+            }
+        }
+
+        &:active .carrusel-icono {
+            background-color: $color-amarillo;
+            transform: scale(0.9);
+        }
+    }
+
+    // Círculo detrás de cada flecha
+    &-icono {
+        width: $tamano-icono-carrusel;
+        height: $tamano-icono-carrusel;
+        background-color: $color-terracota;
+        background-size: $tamano-flecha-carrusel;
+        border-radius: $radio-circulo;
+        transition: background-color $transicion, transform $transicion-rapida;
+    }
+}
