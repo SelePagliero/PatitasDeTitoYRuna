@@ -27,6 +27,6 @@
     &:active {
         background-color: $color-amarillo;
         color: $color-marron;
-        transform: scale(0.96);
+        transform: scale($escala-boton-activo);
     }
 }

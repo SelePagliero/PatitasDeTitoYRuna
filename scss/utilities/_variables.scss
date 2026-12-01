@@ -66,6 +66,12 @@ $sombra-tarjeta: 0 8px 16px rgba($color-marron, 0.15);
 $sombra-tarjeta-activa: 0 2px 6px rgba($color-marron, 0.2);
 $opacidad-control: 0.85;
 
+// ---------- Animaciones ----------
+$elevacion-tarjeta: -4px;
+$elevacion-tarjeta-activa: -1px;
+$escala-boton-activo: 0.96;
+$escala-icono-activo: 0.9;
+
 // ---------- Breakpoints ----------
 $bp-tablet: 768px;
 $bp-escritorio: 1024px;

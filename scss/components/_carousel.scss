@@ -28,7 +28,7 @@
 
         &:active .carrusel-icono {
             background-color: $color-amarillo;
-            transform: scale(0.9);
+            transform: scale($escala-icono-activo);
         }
     }
 

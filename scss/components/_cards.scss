@@ -12,12 +12,12 @@
 
     &:hover,
     &:focus-within {
-        transform: translateY(-4px);
+        transform: translateY($elevacion-tarjeta);
         box-shadow: $sombra-tarjeta;
     }
 
     &:active {
-        transform: translateY(-1px);
+        transform: translateY($elevacion-tarjeta-activa);
         box-shadow: $sombra-tarjeta-activa;
     }
 }
