@@ -1,0 +1,68 @@
+// ---------- Colores ----------
+$color-marron: #3B2A20;
+$color-crema: #FFF4E3;
+$color-amarillo: #F2C14E;
+$color-terracota: #A8431F;
+$color-blanco: #FFFFFF;
+
+// ---------- Tipografías ----------
+$fuente-titulos: 'Fredoka', sans-serif;
+$fuente-texto: 'Nunito', sans-serif;
+
+$peso-normal: 400;
+$peso-medio: 500;
+$peso-negrita: 700;
+
+$texto-base: 1rem;
+$texto-chico: 0.9rem;
+$texto-h1: 2.5rem;
+$texto-h2: 1.75rem;
+$texto-h3: 1.3rem;
+$texto-modal: 1.5rem;
+
+$interlineado: 1.6;
+$interlineado-titulos: 1.2;
+
+// ---------- Radios ----------
+$radio-chico: 0.5rem;
+$radio-grande: 1rem;
+$radio-pildora: 2rem;
+$radio-circulo: 50%;
+
+// ---------- Espaciados y gaps ----------
+$espacio-xs: 8px;
+$espacio-sm: 10px;
+$espacio-md: 12px;
+$espacio-lg: 16px;
+$espacio-xl: 20px;
+$espacio-xxl: 24px;
+$espacio-seccion: 32px;
+
+// ---------- Bordes ----------
+$borde-fino: 2px;
+$borde-medio: 3px;
+$borde-grueso: 4px;
+$borde-tarjeta: 5px;
+
+// ---------- Anchos ----------
+$ancho-logo: 80px;
+$ancho-contenido: 900px;
+$ancho-maximo-media: 400px;
+$tamano-icono-carrusel: 3rem;
+
+// ---------- Columnas de las grillas ----------
+$columnas-1: 1fr;
+$columnas-2: 1fr 1fr;
+$columnas-3: 1fr 1fr 1fr;
+
+// ---------- Efectos ----------
+$transicion: 0.2s ease;
+$transicion-rapida: 0.1s ease;
+$anillo-foco: 0 0 0 $borde-medio $color-terracota;
+$sombra-tarjeta: 0 8px 16px rgba($color-marron, 0.15);
+$sombra-tarjeta-activa: 0 2px 6px rgba($color-marron, 0.2);
+$opacidad-control: 0.85;
+
+// ---------- Breakpoints ----------
+$bp-tablet: 768px;
+$bp-escritorio: 1024px;
