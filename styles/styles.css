@@ -404,8 +404,20 @@ figure {
     gap: 16px;
 }
 
+.servicios-grilla {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "titulo"
+        "bano"
+        "envios"
+        "asesoramiento";
+    gap: 16px;
+}
+
 .destacados .titulo-seccion,
-.categorias .titulo-seccion {
+.categorias .titulo-seccion,
+.servicios-grilla .titulo-seccion {
     grid-area: titulo;
 }
 
@@ -437,6 +449,18 @@ figure {
     grid-area: higiene;
 }
 
+.tarjeta-bano {
+    grid-area: bano;
+}
+
+.tarjeta-envios {
+    grid-area: envios;
+}
+
+.tarjeta-asesoramiento {
+    grid-area: asesoramiento;
+}
+
 /* ---------- Media query: tablet ---------- */
 @media (min-width: 768px) {
     .destacados {
@@ -453,6 +477,14 @@ figure {
             "titulo titulo"
             "alimentos accesorios"
             "juguetes higiene";
+    }
+
+    .servicios-grilla {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "titulo titulo"
+            "bano envios"
+            "asesoramiento asesoramiento";
     }
 }
 
@@ -471,5 +503,12 @@ figure {
             "titulo titulo"
             "alimentos accesorios"
             "juguetes higiene";
+    }
+
+    .servicios-grilla {
+        grid-template-columns: 1fr 1fr 1fr;
+        grid-template-areas:
+            "titulo titulo titulo"
+            "bano envios asesoramiento";
     }
 }
