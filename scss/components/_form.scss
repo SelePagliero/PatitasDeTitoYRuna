@@ -4,6 +4,44 @@
 // ---------- Formulario ----------
 .formulario {
     @include columna-flex($espacio-lg);
+
+    // Tablet: nombre y correo uno al lado del otro
+    @include tablet {
+        @include grilla($columnas-2);
+        grid-template-areas:
+            "nombre email"
+            "mensaje mensaje"
+            "enviar enviar";
+
+        .campo {
+            max-width: none;
+        }
+    }
+}
+
+.grupo {
+    &-nombre {
+        grid-area: nombre;
+    }
+
+    &-email {
+        grid-area: email;
+    }
+
+    &-mensaje {
+        grid-area: mensaje;
+
+        // Escritorio: más lugar para escribir el mensaje
+        .campo {
+            @include escritorio {
+                min-height: $alto-mensaje;
+            }
+        }
+    }
+
+    &-enviar {
+        grid-area: enviar;
+    }
 }
 
 .etiqueta {

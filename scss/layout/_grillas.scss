@@ -33,7 +33,8 @@
 
 .destacados,
 .categorias,
-.servicios-grilla {
+.servicios-grilla,
+.anfitriones {
     .titulo-seccion {
         grid-area: titulo;
     }
@@ -80,6 +81,14 @@
     &-asesoramiento {
         grid-area: asesoramiento;
     }
+
+    &-tito {
+        grid-area: tito;
+    }
+
+    &-runa {
+        grid-area: runa;
+    }
 }
 
 // ---------- Tablet ----------
@@ -106,6 +115,14 @@
             "titulo titulo"
             "bano envios"
             "asesoramiento asesoramiento";
+    }
+
+    // nosotros.html: las tarjetas de Tito y Runa en 2 columnas
+    .anfitriones {
+        @include grilla($columnas-2);
+        grid-template-areas:
+            "titulo titulo"
+            "tito runa";
     }
 }
 

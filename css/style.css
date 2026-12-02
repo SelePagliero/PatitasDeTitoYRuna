@@ -192,6 +192,13 @@ figure {
   padding-left: 24px;
 }
 
+@media (min-width: 1024px) {
+  .valores .lista {
+    column-count: 2;
+    column-gap: 32px;
+  }
+}
+
 .figura {
   display: flex;
   flex-direction: column;
@@ -215,6 +222,35 @@ figure {
   display: flex;
   flex-direction: column;
   gap: 16px;
+}
+@media (min-width: 768px) {
+  .formulario {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    grid-template-areas: "nombre email" "mensaje mensaje" "enviar enviar";
+  }
+  .formulario .campo {
+    max-width: none;
+  }
+}
+
+.grupo-nombre {
+  grid-area: nombre;
+}
+.grupo-email {
+  grid-area: email;
+}
+.grupo-mensaje {
+  grid-area: mensaje;
+}
+@media (min-width: 1024px) {
+  .grupo-mensaje .campo {
+    min-height: 160px;
+  }
+}
+.grupo-enviar {
+  grid-area: enviar;
 }
 
 .etiqueta {
@@ -339,7 +375,8 @@ figure {
 
 .destacados .titulo-seccion,
 .categorias .titulo-seccion,
-.servicios-grilla .titulo-seccion {
+.servicios-grilla .titulo-seccion,
+.anfitriones .titulo-seccion {
   grid-area: titulo;
 }
 
@@ -373,6 +410,12 @@ figure {
 .tarjeta-asesoramiento {
   grid-area: asesoramiento;
 }
+.tarjeta-tito {
+  grid-area: tito;
+}
+.tarjeta-runa {
+  grid-area: runa;
+}
 
 @media (min-width: 768px) {
   .destacados {
@@ -386,6 +429,12 @@ figure {
   .servicios-grilla {
     grid-template-columns: 1fr 1fr;
     grid-template-areas: "titulo titulo" "bano envios" "asesoramiento asesoramiento";
+  }
+  .anfitriones {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    grid-template-areas: "titulo titulo" "tito runa";
   }
 }
 @media (min-width: 1024px) {
