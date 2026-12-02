@@ -1,4 +1,5 @@
 @use '../utilities/variables' as *;
+@use '../utilities/placeholders';
 
 // ---------- Encabezado ----------
 .encabezado {
@@ -8,11 +9,11 @@
 
 // Logo y nombre de la marca
 .marca {
+    @extend %titulo-base;
     display: flex;
     align-items: center;
     gap: $espacio-md;
     color: $color-crema;
-    font-family: $fuente-titulos;
     font-size: $texto-h2;
     font-weight: $peso-negrita;
     white-space: normal;

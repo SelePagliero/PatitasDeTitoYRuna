@@ -1,4 +1,5 @@
 @use '../utilities/variables' as *;
+@use '../utilities/placeholders';
 @use '../utilities/mixins' as *;
 
 // ---------- Modal de Bootstrap ----------
@@ -25,8 +26,8 @@
 }
 
 .titulo-modal {
+    @extend %titulo-base;
     color: $color-terracota;
-    font-family: $fuente-titulos;
     font-size: $texto-modal;
     font-weight: $peso-negrita;
 }

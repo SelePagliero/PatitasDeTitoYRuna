@@ -1,0 +1,8 @@
+@use 'variables' as *;
+
+// ---------- Placeholders ----------
+// Estilos que comparten todos los textos con la tipografía de títulos.
+// Se aplican con @extend %titulo-base;
+%titulo-base {
+    font-family: $fuente-titulos;
+}

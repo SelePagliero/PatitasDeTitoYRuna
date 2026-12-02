@@ -1,3 +1,5 @@
+@use 'sass:math';
+
 // ---------- Colores ----------
 $color-marron: #3B2A20;
 $color-crema: #FFF4E3;
@@ -30,13 +32,16 @@ $radio-pildora: 2rem;
 $radio-circulo: 50%;
 
 // ---------- Espaciados y gaps ----------
-$espacio-xs: 8px;
+// Valores base
 $espacio-sm: 10px;
 $espacio-md: 12px;
 $espacio-lg: 16px;
-$espacio-xl: 20px;
-$espacio-xxl: 24px;
-$espacio-seccion: 32px;
+
+// Valores calculados a partir de los base
+$espacio-xs: math.div($espacio-lg, 2);   // 8px
+$espacio-xl: $espacio-sm * 2;            // 20px
+$espacio-xxl: $espacio-md * 2;           // 24px
+$espacio-seccion: $espacio-lg * 2;       // 32px
 
 // ---------- Bordes ----------
 $borde-fino: 2px;

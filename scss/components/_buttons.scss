@@ -1,13 +1,14 @@
 @use '../utilities/variables' as *;
+@use '../utilities/placeholders';
 
 // ---------- Botones ----------
 .boton {
+    @extend %titulo-base;
     padding: $espacio-sm $espacio-xxl;
     background-color: $color-terracota;
     color: $color-blanco;
     border: none;
     border-radius: $radio-pildora;
-    font-family: $fuente-titulos;
     font-size: $texto-base;
     font-weight: $peso-medio;
     cursor: pointer;

@@ -3,14 +3,8 @@
 
 // ---------- Grillas de tarjetas ----------
 // Base mobile: todo apilado en 1 columna
-@mixin grilla-base {
-    display: grid;
-    grid-template-columns: $columnas-1;
-    gap: $espacio-lg;
-}
-
 .destacados {
-    @include grilla-base;
+    @include grilla($columnas-1);
     grid-template-areas:
         "titulo"
         "cachorros"
@@ -19,7 +13,7 @@
 }
 
 .categorias {
-    @include grilla-base;
+    @include grilla($columnas-1);
     grid-template-areas:
         "titulo"
         "alimentos"
@@ -29,7 +23,7 @@
 }
 
 .servicios-grilla {
-    @include grilla-base;
+    @include grilla($columnas-1);
     grid-template-areas:
         "titulo"
         "bano"

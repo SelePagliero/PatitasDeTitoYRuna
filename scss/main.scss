@@ -4,6 +4,8 @@
 
 // Base
 @use 'base/base';
+// Los placeholders se cargan después del reset para que * siga siendo la primera regla del CSS
+@use 'utilities/placeholders';
 @use 'base/animaciones';
 @use 'base/tipografia';
 

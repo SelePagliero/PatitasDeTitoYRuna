@@ -23,6 +23,10 @@ figure {
   line-height: 1.6;
 }
 
+.titulo-modal, .boton, .marca, .titulo-principal, .titulo-seccion, .titulo-articulo {
+  font-family: "Fredoka", sans-serif;
+}
+
 @keyframes aparecer {
   from {
     opacity: 0;
@@ -35,7 +39,6 @@ figure {
 }
 .titulo-principal {
   color: #A8431F;
-  font-family: "Fredoka", sans-serif;
   font-size: 2.5rem;
   font-weight: 700;
   line-height: 1.2;
@@ -44,14 +47,12 @@ figure {
 .titulo-seccion {
   padding-bottom: 8px;
   color: #3B2A20;
-  font-family: "Fredoka", sans-serif;
   font-size: 1.75rem;
   font-weight: 500;
   border-bottom: 3px solid #F2C14E;
 }
 .titulo-articulo {
   color: #A8431F;
-  font-family: "Fredoka", sans-serif;
   font-size: 1.3rem;
   font-weight: 500;
 }
@@ -71,7 +72,6 @@ figure {
   align-items: center;
   gap: 12px;
   color: #FFF4E3;
-  font-family: "Fredoka", sans-serif;
   font-size: 1.75rem;
   font-weight: 700;
   white-space: normal;
@@ -150,7 +150,6 @@ figure {
   color: #FFFFFF;
   border: none;
   border-radius: 2rem;
-  font-family: "Fredoka", sans-serif;
   font-size: 1rem;
   font-weight: 500;
   cursor: pointer;
@@ -287,7 +286,6 @@ figure {
 
 .titulo-modal {
   color: #A8431F;
-  font-family: "Fredoka", sans-serif;
   font-size: 1.5rem;
   font-weight: 700;
 }
