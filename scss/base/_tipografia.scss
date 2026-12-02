@@ -8,6 +8,7 @@
         font-size: $texto-h1;
         font-weight: $peso-negrita;
         line-height: $interlineado-titulos;
+        animation: aparecer $duracion-aparicion ease-out;
     }
 
     &-seccion {

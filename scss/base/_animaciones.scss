@@ -1,0 +1,15 @@
+@use '../utilities/variables' as *;
+
+// ---------- Animaciones propias ----------
+// El elemento aparece de a poco y sube apenas unos píxeles
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY($desplazamiento-aparicion);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

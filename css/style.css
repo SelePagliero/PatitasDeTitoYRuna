@@ -23,12 +23,23 @@ figure {
   line-height: 1.6;
 }
 
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
 .titulo-principal {
   color: #A8431F;
   font-family: "Fredoka", sans-serif;
   font-size: 2.5rem;
   font-weight: 700;
   line-height: 1.2;
+  animation: aparecer 0.6s ease-out;
 }
 .titulo-seccion {
   padding-bottom: 8px;
