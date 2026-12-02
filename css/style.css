@@ -192,13 +192,6 @@ figure {
   padding-left: 24px;
 }
 
-@media (min-width: 1024px) {
-  .valores .lista {
-    column-count: 2;
-    column-gap: 32px;
-  }
-}
-
 .figura {
   display: flex;
   flex-direction: column;

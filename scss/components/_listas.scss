@@ -1,15 +1,6 @@
 @use '../utilities/variables' as *;
-@use '../utilities/mixins' as *;
 
 // ---------- Listas ----------
 .lista {
     padding-left: $espacio-xxl;
-}
-
-// nosotros.html: en escritorio los valores se reparten en 2 columnas
-.valores .lista {
-    @include escritorio {
-        column-count: 2;
-        column-gap: $espacio-seccion;
-    }
 }
