@@ -1,5 +1,5 @@
 # Patitas de Tito y Runa
 
-Sitio web de un petshop hecho con HTML, CSS y Bootstrap.
+Sitio web de un petshop hecho con HTML, SCSS y Bootstrap.
 
-Sitio publicado: https://selepagliero.github.io/PatitasDeTitoYRuna/
+Sitio publicado: https://patitas-de-tito-y-runa.netlify.app
